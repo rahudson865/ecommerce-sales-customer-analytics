@@ -1,0 +1,18 @@
+{
+  "raw_rows": 541909,
+  "duplicates": 5268,
+  "sales_rows": 524878,
+  "adjustment_rows": 9251,
+  "excluded_other_rows": 2512,
+  "gross_sales": 10642110.8,
+  "negative_adjustments": -893979.73,
+  "net_recorded_value": 9748131.07,
+  "invoices": 19960,
+  "average_invoice": 533.17,
+  "known_customers": 4338,
+  "anonymous_sales_share": 0.164902,
+  "top_country": "United Kingdom",
+  "top_country_share": 0.845861,
+  "start": "2010-12-01 08:26:00",
+  "end": "2011-12-09 12:50:00"
+}
